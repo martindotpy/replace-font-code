@@ -1,0 +1,11 @@
+[package]
+name = "replace-font-code"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+clap = { version = "4.5.60", features = ["derive"] }
+clap_complete = "4.5.66"
+wax = "0.6.0"
+rayon = "1.11.0"
